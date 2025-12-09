@@ -1,1 +1,13 @@
 body{background-color:rgb(255, 241, 116);}
+
+h1{
+    background-color:white;
+}
+h2{
+    background-color: #88defb;
+}
+ul{
+    margin-left: 1rem;
+    background-color:darkslategray;
+    border: 2px solid black;
+}
